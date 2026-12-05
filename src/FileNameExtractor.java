@@ -21,8 +21,8 @@ public class FileNameExtractor {
             return;
         }
 
-        // 3. 定义输出的 txt 文件路径（默认输出到目标文件夹下，命名为 file_list.txt）
-        Path outputPath = dirPath.resolve("file_list.txt");
+        // 3. 定义输出的 txt 文件路径（默认输出到目标文件夹下，命名为 file_list.csv）
+        Path outputPath = dirPath.resolve("file_list.csv");
 
         // 4. 遍历文件夹并提取文件名
         try (Stream<Path> paths = Files.list(dirPath)) { // 注意：Files.list 只遍历当前层，不会进入子文件夹
