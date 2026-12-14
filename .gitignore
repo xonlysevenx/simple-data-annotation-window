@@ -28,3 +28,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Java build artifacts and local output ###
+*.class
+labels.csv
+file_list.csv
